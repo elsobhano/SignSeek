@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+*.so
+.DS_Store
+.vscode/
+
+# model weights and any locally extracted pose data
+ckpts/
+datasets/
+*.pth
+*.pt
+*.safetensors
+*.h5
+*.npz
+
+# run artefacts
+output/
+outputs/
+logs/
+wandb/
+# interactive demo: not released yet
+demo/
