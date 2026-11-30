@@ -1,0 +1,8 @@
+torch>=2.0
+numpy
+pandas
+h5py
+opencv-python
+matplotlib
+safetensors
+huggingface_hub>=0.20   # fetches the released weights on first use
